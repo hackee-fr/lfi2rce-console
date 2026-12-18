@@ -1,0 +1,13 @@
+# Sorties / loot — ne jamais commit de données de cibles réelles ou de flags
+loot/
+output/
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Éditeurs
+.vscode/
+.idea/
+*.swp
